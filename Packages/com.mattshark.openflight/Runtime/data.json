@@ -1,7 +1,7 @@
 {
   "$schema": "./data_schema.json",
-  "JSON Version": "2.88.0",
-  "JSON Date": "2026-12-02",
+  "JSON Version": "2.89.0",
+  "JSON Date": "2026-12-22",
   "Contributers": [
     "ItsFloofy",
     "Daernaro",
@@ -86,7 +86,8 @@
     "Icyvarix",
     "Nicoreda",
     "bassiy",
-    "Void The Avali"
+    "Void The Avali",
+    "Cayara"
   ],
   "Bases": {
     "Kitavali": {
@@ -2485,6 +2486,18 @@
         ],
         "Weight": 1,
         "WingtipOffset": 18.5
+      }
+    },
+    "Cayavali": {
+      "Original": {
+        "Name": "Cayavali",
+        "Creator": "Cayara",
+        "Introducer": "Cayara",
+        "Hash": [
+          "1197866527v2"
+        ],
+        "Weight": 1,
+        "WingtipOffset": 4.25
       }
     }
   }
